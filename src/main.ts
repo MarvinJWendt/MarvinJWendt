@@ -24,8 +24,9 @@ const MIN_DEPENDENTS_RATIO = 0.5;
 const MAX_DEPENDENTS_FAILURE_RATIO = 0.1;
 
 /**
- * A contribution total below this share of the previous one is treated as a token that cannot see
- * private contributions, not as real history. Past years never shrink by themselves.
+ * A contribution total below this share of the previous one is treated as private contributions
+ * going missing (the profile setting turned off, or an API change), not as real history. Past
+ * years never shrink by themselves.
  */
 const MIN_CONTRIBUTIONS_RATIO = 0.9;
 
@@ -47,7 +48,7 @@ async function refresh(previous: Stats, withDependents: boolean): Promise<Stats>
   if (totalContributions(stats) < totalContributions(previous) * MIN_CONTRIBUTIONS_RATIO) {
     warn(
       `keeping the previous contributions: the total fell from ${totalContributions(previous)} to ${totalContributions(stats)}, ` +
-        "check that the token belongs to the profile owner",
+        "check that the profile still shows private contributions",
     );
     stats.contributionsPerYear = previous.contributionsPerYear;
   }

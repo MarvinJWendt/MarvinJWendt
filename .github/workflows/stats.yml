@@ -39,19 +39,11 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      - name: Check for the stats token
-        env:
-          HAS_STATS_TOKEN: ${{ secrets.STATS_TOKEN != '' }}
-        run: |
-          if [ "$HAS_STATS_TOKEN" != "true" ]; then
-            echo "::warning::STATS_TOKEN is not set, private contributions may be missing. The run keeps the previous contributions if the total drops."
-          fi
-
       - name: Refresh stats
         env:
-          # A fine-grained token of the profile owner sees the same contribution totals as the
-          # profile page. The workflow token works as a fallback for everything public.
-          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          # The profile shows private contributions as counts, so the workflow token sees the same
+          # totals as the profile page and no personal token is needed.
+          GITHUB_TOKEN: ${{ github.token }}
           DEPENDENTS: ${{ github.event.schedule == '17 4 * * 1' || inputs.dependents == true }}
         run: |
           args=()
