@@ -1,0 +1,75 @@
+name: Stats
+
+on:
+  schedule:
+    # Daily refresh of contributions, stars and repositories, except on Mondays.
+    - cron: "17 4 * * 0,2-6"
+    # Monday refresh that also re-scrapes dependents, which takes several minutes.
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      dependents:
+        description: Also re-scrape dependents
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check for the stats token
+        env:
+          HAS_STATS_TOKEN: ${{ secrets.STATS_TOKEN != '' }}
+        run: |
+          if [ "$HAS_STATS_TOKEN" != "true" ]; then
+            echo "::warning::STATS_TOKEN is not set, private contributions may be missing. The run keeps the previous contributions if the total drops."
+          fi
+
+      - name: Refresh stats
+        env:
+          # A fine-grained token of the profile owner sees the same contribution totals as the
+          # profile page. The workflow token works as a fallback for everything public.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          DEPENDENTS: ${{ github.event.schedule == '17 4 * * 1' || inputs.dependents == true }}
+        run: |
+          args=()
+          if [ "$DEPENDENTS" = "true" ]; then args+=(--dependents); fi
+          pnpm stats "${args[@]}"
+
+      - name: Commit changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Stats are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data assets README.md
+          git commit -m "Update stats"
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase "$remote" "$GITHUB_REF_NAME"
+          git push "$remote" "HEAD:$GITHUB_REF_NAME"

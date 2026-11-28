@@ -32,9 +32,11 @@ I started programming at 11 and never really stopped. Today I work as a full-sta
 
 <br>
 
+<!-- stats:start -->
 <p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/panel-dark.svg">
-  <img src="assets/panel-light.svg" alt="15,154 contributions since 2017. 7,443 stars earned, 3,841 repos depend on my code, 141 public repos." width="100%">
+  <img src="assets/panel-light.svg" alt="15,156 contributions since 2017. 7,443 stars earned, 3,839 repos depend on my code, 136 open source repos." width="100%">
 </picture></p>
 
-<sub>Stars and dependents cover my own repositories and the organizations I maintain. The dependents count is an estimate based on GitHub's dependency graph. Last updated November 2026.</sub>
+<sub>Updated daily, dependents weekly. Stars and dependents cover my own repositories and the organizations I maintain. The dependents count is an estimate based on GitHub's dependency graph.</sub>
+<!-- stats:end -->

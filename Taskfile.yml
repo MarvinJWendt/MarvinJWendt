@@ -1,0 +1,43 @@
+version: "3"
+
+tasks:
+  install:
+    desc: Install dependencies
+    cmds:
+      - pnpm install
+    sources:
+      - package.json
+      - pnpm-lock.yaml
+    generates:
+      - node_modules/.modules.yaml
+
+  stats:
+    desc: Refresh contributions, stars and repositories, then render
+    deps: [install]
+    cmds:
+      - GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}" pnpm stats
+
+  stats:dependents:
+    desc: Refresh everything including the dependents scrape (several minutes)
+    deps: [install]
+    cmds:
+      - GITHUB_TOKEN="${GITHUB_TOKEN:-$(gh auth token)}" pnpm stats --dependents
+
+  render:
+    desc: Render the panel and README block from data/stats.json without calling GitHub
+    deps: [install]
+    cmds:
+      - pnpm stats --render-only
+
+  test:
+    desc: Run the tests
+    deps: [install]
+    cmds:
+      - pnpm test
+
+  check:
+    desc: Typecheck and test
+    deps: [install]
+    cmds:
+      - pnpm typecheck
+      - pnpm test
