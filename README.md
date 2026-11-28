@@ -1,53 +1,40 @@
-<!--suppress ALL -->
-<h1 align="center">Hi 👋, I'm Marvin</h1>
-<p align="center">
-    <a href="https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%2FcodeSTACKr&screen_name=MarvinJWendt">
-        <img src="https://img.shields.io/badge/follow-%40MarvinJWendt-1DA1F2?logo=twitter&style=for-the-badge"/>
-    </a>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="MarvinJWendt: I build developer tools for Go and the terminal" width="100%">
+</picture>
+
+<p>
+<a href="https://mjw.dev"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg">
+  <img src="assets/btn-site-light.svg" alt="mjw.dev" height="36">
+</picture></a>&nbsp;
+<a href="https://marvin.ws/linkedin"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg">
+  <img src="assets/btn-linkedin-light.svg" alt="LinkedIn" height="36">
+</picture></a>&nbsp;
+<a href="https://marvin.ws/twitter"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg">
+  <img src="assets/btn-x-light.svg" alt="X" height="36">
+</picture></a>&nbsp;
+<a href="https://mjw.dev/socials"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-socials-dark.svg">
+  <img src="assets/btn-socials-light.svg" alt="All socials" height="36">
+</picture></a>
 </p>
 
-## About me
+</div>
 
-I have started programming when I was 11 years old 👶  
-Since then I developed a deep love for the open source community and software engineering 💙  
-I write articles about tech stuff and I develop tools to make development easier ✍️  
-I am currently working as a full-stack engineer 👨‍💻
+<br>
 
-## Projects
+I started programming at 11 and never really stopped. Today I work as a full-stack engineer. In my spare time I maintain Go libraries: [pterm](https://github.com/pterm/pterm) for terminal output, [atomicgo](https://github.com/atomicgo) for small terminal utilities like keyboard and cursor control, and [instl](https://github.com/installer/instl), which installs any GitHub project with one command.
 
-I am the creator of:
-- [@pterm](https://github.com/pterm/pterm): One of the most used TUI libraries in Go 💙
-- [@atomicgo](https://github.com/atomicgo): A collection of small Go libraries 📦
-- [@installer](https://github.com/installer/instl): An easy to use installer for all GitHub projects 🔧
+<br>
 
-I also have many more open source projects, like [Testza](https://github.com/MarvinJWendt/testza).
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/panel-dark.svg">
+  <img src="assets/panel-light.svg" alt="15,154 contributions since 2017. 7,443 stars earned, 3,841 repos depend on my code, 141 public repos." width="100%">
+</picture></p>
 
-## Follow me on Social Media!
-<a href="https://marvin.ws/twitter" target="blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="marvinjwendt" />
-</a>
-<a href="https://www.marvin.ws/linkedin" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="marvinjwendt" />
-</a>
-<a href="https://marvin.ws/blog" target="blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="marvinjwendt" />
-</a>
-<a href="https://marvin.ws/instagram" target="blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="marvinjwendt" />
-</a>
-<a href="https://marvin.ws/stackoverflow" target="blank">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="marvinjwendt" />
-</a>
-
-<br><br>
-
----
-
-<p align="center">
-<a href="https://discord.gg/vE2dNkfAmF">
-<img width="200" src="https://user-images.githubusercontent.com/31022056/158916278-4504b838-7ecb-4ab9-a900-7dc002aade78.png" alt="Join us on Discord!" />
-<br/>
-<b>Join me on Discord for support, discussions, updates and general talk!</b>
-</a>
-</p>
-
+<sub>Stars and dependents cover my own repositories and the organizations I maintain. The dependents count is an estimate based on GitHub's dependency graph. Last updated November 2026.</sub>
