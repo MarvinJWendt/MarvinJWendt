@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="MarvinJWendt: I build developer tools for Go and the terminal" width="100%">
+  <img src="assets/banner-light.svg" alt="MarvinJWendt: I build all kinds of things" width="100%">
 </picture>
 
 <p>
