@@ -1,8 +1,18 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="MarvinJWendt: I build all kinds of things" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/eyebrow-dark.svg">
+  <img src="assets/eyebrow-light.svg" alt="Full-stack engineer, Germany" width="100%">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://assets.mjw.dev/mjw/wordmark/wordmark-dark.svg">
+  <img src="https://assets.mjw.dev/mjw/wordmark/wordmark-light.svg" alt="MarvinJWendt" width="58%">
+</picture>
+<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tagline-dark.svg">
+  <img src="assets/tagline-light.svg" alt="I build all kinds of things." width="100%">
 </picture>
 
 <p>
