@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="670" viewBox="0 0 1280 670">
   <rect x="0.5" y="0.5" width="1279" height="669" rx="16" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="64" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328">16,203 contributions since 2017</text>
+  <text x="64" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#1f2328">16,217 contributions since 2017</text>
   <text x="1216" y="88" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#59636e">PER YEAR</text>
   <line x1="64" y1="380.5" x2="1216" y2="380.5" stroke="#d0d7de"/>
   <rect x="89.3" y="378.0" width="64.5" height="2.0" rx="4" fill="#d0d7de"/>
   <text x="121.6" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2017</text>
-  <rect x="204.5" y="334.2" width="64.5" height="45.8" rx="4" fill="#d0d7de"/>
+  <rect x="204.5" y="334.4" width="64.5" height="45.6" rx="4" fill="#d0d7de"/>
   <text x="236.8" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2018</text>
-  <rect x="319.7" y="335.5" width="64.5" height="44.5" rx="4" fill="#d0d7de"/>
+  <rect x="319.7" y="335.7" width="64.5" height="44.3" rx="4" fill="#d0d7de"/>
   <text x="352.0" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2019</text>
-  <rect x="434.9" y="273.8" width="64.5" height="106.2" rx="4" fill="#d0d7de"/>
+  <rect x="434.9" y="274.2" width="64.5" height="105.8" rx="4" fill="#d0d7de"/>
   <text x="467.2" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2020</text>
-  <rect x="550.1" y="255.6" width="64.5" height="124.4" rx="4" fill="#d0d7de"/>
+  <rect x="550.1" y="256.0" width="64.5" height="124.0" rx="4" fill="#d0d7de"/>
   <text x="582.4" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2021</text>
-  <rect x="665.3" y="237.9" width="64.5" height="142.1" rx="4" fill="#d0d7de"/>
+  <rect x="665.3" y="238.4" width="64.5" height="141.6" rx="4" fill="#d0d7de"/>
   <text x="697.6" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2022</text>
-  <rect x="780.5" y="308.1" width="64.5" height="71.9" rx="4" fill="#d0d7de"/>
+  <rect x="780.5" y="308.3" width="64.5" height="71.7" rx="4" fill="#d0d7de"/>
   <text x="812.8" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2023</text>
-  <rect x="895.7" y="188.8" width="64.5" height="191.2" rx="4" fill="#d0d7de"/>
+  <rect x="895.7" y="189.5" width="64.5" height="190.5" rx="4" fill="#d0d7de"/>
   <text x="928.0" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2024</text>
-  <rect x="1010.9" y="326.0" width="64.5" height="54.0" rx="4" fill="#d0d7de"/>
+  <rect x="1010.9" y="326.2" width="64.5" height="53.8" rx="4" fill="#d0d7de"/>
   <text x="1043.2" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#59636e">2025</text>
   <rect x="1126.1" y="150.0" width="64.5" height="230.0" rx="4" fill="#0091b5"/>
   <text x="1158.4" y="412" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#1f2328">2026</text>
-  <text x="1158.4" y="138.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#1f2328">3,686</text>
+  <text x="1158.4" y="138.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#1f2328">3,700</text>
   <line x1="0" y1="470.5" x2="1280" y2="470.5" stroke="#d0d7de"/>
-  <text x="213.33333333333334" y="574" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-2" fill="#1f2328">7,444</text>
+  <text x="213.33333333333334" y="574" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-2" fill="#1f2328">7,445</text>
   <text x="213.33333333333334" y="614" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#59636e">STARS EARNED</text>
   <text x="640" y="574" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-2" fill="#1f2328">3,859</text>
   <text x="640" y="614" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#59636e">REPOS DEPEND ON MY CODE</text>
